@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-163520-F46C-EquilateralTriangleInAtMostTwoVertexCentroidMoves",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ba57f0bd861b6217947b9c2d595068927cce833eeffbd38d7d0d4ce7cf9750c8",
+      "source": {
+        "revision": "bbed0566eeff900398837a300bbb503bb8068646",
+        "path": "README.md",
+        "sha256": "6eb7887a299f8b2fd67c035ee9155202f2e705fec7956d935b480b5141fce909",
+        "authors": [
+          "Joseph O’Rourke",
+          "Steve Gray"
+        ],
+        "locator": "Problem 60, Partial and Related Results, triangle in two moves",
+        "prior_credit": "The Open Problems Project records this triangle bound in Steve Gray’s problem on vertex-centroid moves. Joseph O’Rourke and Gray revised the entry in August 2005. The entry does not separately name the author of the triangle argument."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every noncollinear labelled triangle in the real plane can be made equilateral in at most two vertex-centroid moves.",
+          "title": "Making a triangle equilateral in at most two centroid moves",
+          "value": "The exact two-step bound can be checked through a concrete construction. A finite reachability result for arbitrary polygons by itself gives no such short bound."
+        },
+        "zh": {
+          "statement": "实平面内任意三个不共线的带标号顶点，都可经至多两次顶点重心移动构成等边三角形。",
+          "title": "至多两次顶点重心移动得到等边三角形",
+          "value": "这个命题把三角形的步数上界明确为两步，便于直接检验几何构造。任意多边形的有限步可达性本身并不给出这一上界。"
+        }
+      }
+    }
+  }
 }
