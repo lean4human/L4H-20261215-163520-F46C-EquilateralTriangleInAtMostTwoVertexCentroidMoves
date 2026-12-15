@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Repeated labels give equality and so cannot serve.",
+      "clause": "triangle",
+      "conclusion": "It expresses that the points do not lie on one line.",
+      "definitions": "The inequality says that a cross product is not zero.",
+      "dependencies": "Uses products of real coordinates only.",
+      "hypotheses": "No simplicity of the polygon is required.",
+      "nonvacuity": "The corners of any proper triangle satisfy it.",
+      "quantifiers": "Three labels are found for which the condition holds.",
+      "scope_and_credit": "It separates proper inputs from the degenerate ones.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For zero points the value is irrelevant and never used.",
+      "clause": "centroid",
+      "conclusion": "This is the mean of the vertex coordinates from the entry.",
+      "definitions": "Each coordinate is the sum over all vertices divided by their number.",
+      "dependencies": "Uses finite sums and division of real numbers.",
+      "hypotheses": "The number of vertices is at least three in the target.",
+      "nonvacuity": "For a triangle it is the common point of the medians.",
+      "quantifiers": "Defined for every list of points, with no condition.",
+      "scope_and_credit": "The entry defines the centroid by the same fraction of the sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At coincidence the first clause keeps the vertex in place.",
+      "clause": "move",
+      "conclusion": "The second clause is the free departure at coincidence.",
+      "definitions": "The vertex goes to a point of the line through it and the mean.",
+      "dependencies": "Uses scalar multiples of pairs of real numbers.",
+      "hypotheses": "The parameter may be any real number, as the line is full.",
+      "nonvacuity": "The parameter one moves the vertex onto the mean.",
+      "quantifiers": "One index is chosen, and one real parameter for the move.",
+      "scope_and_credit": "The entry describes a translation along this line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The value is zero only for equal points.",
+      "clause": "distance",
+      "conclusion": "Equal values mean equal Euclidean distances.",
+      "definitions": "The value is the sum of squares of coordinate differences.",
+      "dependencies": "Uses squares of real numbers only.",
+      "hypotheses": "No square root is taken, so no sign question arises.",
+      "nonvacuity": "Distinct points have a positive value.",
+      "quantifiers": "Defined for every pair of points in the plane.",
+      "scope_and_credit": "A standard way to compare lengths of sides.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pairs of equal labels are left out.",
+      "clause": "equal",
+      "conclusion": "The triangle is equilateral in the usual sense.",
+      "definitions": "All three squared distances equal this number.",
+      "dependencies": "Uses the squared distance defined before.",
+      "hypotheses": "Positivity excludes three equal points.",
+      "nonvacuity": "The corners of a regular triangle satisfy it.",
+      "quantifiers": "One positive number serves for all pairs of labels.",
+      "scope_and_credit": "This is the meaning of equilateral in the entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equilateral inputs need no step at all.",
+      "clause": "steps",
+      "conclusion": "The last polygon of the sequence is equilateral.",
+      "definitions": "The number of steps is at most two.",
+      "dependencies": "An elementary construction with two medians proves it.",
+      "hypotheses": "The strict reading of moves is used throughout.",
+      "nonvacuity": "Right triangles with unequal legs need real moves.",
+      "quantifiers": "Universal over all labelled triangles that are not collinear.",
+      "scope_and_credit": "The entry records the claim without naming its author.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "59a50b0a73e75bd58254da3e18440f184428c2e44afdbf4442fffa5d33efbc5d",
+  "repository": "lean4human/L4H-20261215-163520-F46C-EquilateralTriangleInAtMostTwoVertexCentroidMoves",
+  "reviewer_operation": "site-review-FETraCKs01oCH5vY6H8jfIGGpmYfRl5A2bM-jFsfGD8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The entry states that a triangle can be made equilateral in two moves. The target takes any three points that are not collinear and finds a sequence of at most two vertex moves whose last polygon has three equal positive distances.",
+  "source_digest": "6eb7887a299f8b2fd67c035ee9155202f2e705fec7956d935b480b5141fce909",
+  "target_id": "proposition"
+}
