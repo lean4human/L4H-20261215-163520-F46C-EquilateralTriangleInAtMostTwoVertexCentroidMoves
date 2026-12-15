@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ba57f0bd861b6217947b9c2d595068927cce833eeffbd38d7d0d4ce7cf9750c8",
-      "source": {
-        "revision": "bbed0566eeff900398837a300bbb503bb8068646",
-        "path": "README.md",
-        "sha256": "6eb7887a299f8b2fd67c035ee9155202f2e705fec7956d935b480b5141fce909",
-        "authors": [
-          "Joseph O’Rourke",
-          "Steve Gray"
-        ],
-        "locator": "Problem 60, Partial and Related Results, triangle in two moves",
-        "prior_credit": "The Open Problems Project records this triangle bound in Steve Gray’s problem on vertex-centroid moves. Joseph O’Rourke and Gray revised the entry in August 2005. The entry does not separately name the author of the triangle argument."
-      },
       "reading": {
         "en": {
           "statement": "Every noncollinear labelled triangle in the real plane can be made equilateral in at most two vertex-centroid moves.",
@@ -36,7 +23,44 @@
           "title": "至多两次顶点重心移动得到等边三角形",
           "value": "这个命题把三角形的步数上界明确为两步，便于直接检验几何构造。任意多边形的有限步可达性本身并不给出这一上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Allow zero, one or two moves. An equilateral input requires none. A step that leaves its vertex fixed can be omitted. Collinear triples are excluded. Neither of the constructed moves reaches the opposite midpoint, so no rule for arbitrary departure from coincidence is needed.",
+        "correspondence": {
+          "conclusion": "A sequence of at most two prescribed single-vertex moves ends in an equilateral triangle, with all pairwise squared distances equal and positive.",
+          "correspondence": "Direct construction for this submission. Start with vertices A, B, C and let M be the midpoint of BC. The median AM contains the current centroid. The disk centered at B with radius BC contains M strictly inside, since BM is half of BC. The ray from M through A meets the circle at a point D on the same side of BC as A. Move A to D along this median. Now BD equals BC, so B lies on the perpendicular bisector of DC. The new centroid lies on this same line, which is the median from B. Move B along that line to the equilateral apex on DC on the same side of DC as B. The apex exists because D and C are distinct. Both moves preserve noncollinearity even along the traversed segments. Any identity step can be omitted.",
+          "definitions": "The determinant condition supplies a nondegenerate triangle. Each geometric move updates just one coordinate pair by a real multiple of its displacement toward the current mean. Equality of all positive squared side lengths is exactly equilateralness.",
+          "hypotheses": "Noncollinearity puts each vertex off the opposite side. Its median therefore gives a well-defined vertex-centroid line. The selected vertex is allowed to move in either direction.",
+          "reviewer": "site-review-FETraCKs01oCH5vY6H8jfIGGpmYfRl5A2bM-jFsfGD8",
+          "scope": "TOPP asserts the bound for triangles. Hawley explicitly assumes at least four vertices for the general procedure and mentions the triangle bound. Guan establishes finite reachability for general configurations. Neither citation is used as a written proof of the two-move bound.",
+          "source_statement": "Every noncollinear labelled triangle in the real plane can be made equilateral in at most two vertex-centroid moves."
+        },
+        "dependencies": "The centroid is two thirds of the way from a vertex to the midpoint of the opposite side. The geometric argument uses intersection of a ray from the interior of a disk with its circumference, and the perpendicular bisector of a segment. No arbitrary-polygon reachability theorem is assumed.",
+        "domains": "Three labelled points in the real plane with a nonzero determinant of two side vectors. All move parameters are real. Each step recalculates the arithmetic mean.",
+        "evidence": {
+          "audit_sha256": "443f939f5412cbbd977d3202344043281d4da59814ce980f876804f535ef8e0d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "59a50b0a73e75bd58254da3e18440f184428c2e44afdbf4442fffa5d33efbc5d"
+        },
+        "nonvacuity": "The origin and the two coordinate unit points form a noncollinear but nonequilateral input. Squared side lengths must all equal one positive number, so a collapsed triple cannot be a target.",
+        "preparer": "site-publication-bbed0566eeff900398837a300bbb503bb8068646",
+        "reviewer": "site-review-FETraCKs01oCH5vY6H8jfIGGpmYfRl5A2bM-jFsfGD8",
+        "source_sha256": "6eb7887a299f8b2fd67c035ee9155202f2e705fec7956d935b480b5141fce909",
+        "target_digest": "ba57f0bd861b6217947b9c2d595068927cce833eeffbd38d7d0d4ce7cf9750c8"
+      },
+      "source": {
+        "authors": [
+          "Joseph O’Rourke",
+          "Steve Gray"
+        ],
+        "locator": "Problem 60, Partial and Related Results, triangle in two moves",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project records this triangle bound in Steve Gray’s problem on vertex-centroid moves. Joseph O’Rourke and Gray revised the entry in August 2005. The entry does not separately name the author of the triangle argument.",
+        "revision": "bbed0566eeff900398837a300bbb503bb8068646",
+        "sha256": "6eb7887a299f8b2fd67c035ee9155202f2e705fec7956d935b480b5141fce909"
+      },
+      "state": "ready",
+      "target_digest": "ba57f0bd861b6217947b9c2d595068927cce833eeffbd38d7d0d4ce7cf9750c8"
     }
   }
 }
